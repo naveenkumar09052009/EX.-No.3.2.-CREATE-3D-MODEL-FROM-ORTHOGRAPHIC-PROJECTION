@@ -10,6 +10,7 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+
 1.	Open new file and then select sketch icon.
 2.	Select the plane for sketching. 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
@@ -38,10 +39,14 @@ To create a 3D model from given orthographic projection.
 
 ![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+
+
+
 
 ## OUTPUT:
+<img width="1017" height="715" alt="Screenshot 2026-11-30 191820" src="https://github.com/user-attachments/assets/b4aefeb9-88d4-4766-8265-60d379487e91" />
+
+<img width="1087" height="726" alt="Screenshot 2026-11-30 191911" src="https://github.com/user-attachments/assets/976d2981-573f-4a3a-b9bf-cc1d3bbac541" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
