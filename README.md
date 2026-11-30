@@ -10,35 +10,38 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1.	Start a new design. Open the software and create a new part file. Set the units to millimetres.
+2.	Sketch the body profile. Select the front plane and draw a circle radius110 mm
+And center rectangle 120mm
+ 
+<img width="560" height="499" alt="image" src="https://github.com/user-attachments/assets/2d31ac0f-e18c-4fd3-a77a-bfb25c1640bc" />
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+3.	Ues trim option to remove unwanted sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+ <img width="646" height="432" alt="image" src="https://github.com/user-attachments/assets/408d7a6a-e015-41ba-ad4d-0ad1833866a4" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+4.	Extrude the block. Extrude the profile by about 50 mm to form the rectangular body.
+ <img width="646" height="432" alt="image" src="https://github.com/user-attachments/assets/380712ba-f6f3-4a44-9919-6873f9b3876d" />
 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+5.	 On the side plane, sketch the profile , draw the circle diameter 20 in top view from the origin and use extrude option and cut
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+ 
+<img width="716" height="547" alt="image" src="https://github.com/user-attachments/assets/06d8d7a6-37c0-4ed4-9229-434f76021330" />
 
+
+6.	Create a sketch and draw a circle
+ 
+7.	Use extrude to 30mm
+ <img width="940" height="669" alt="image" src="https://github.com/user-attachments/assets/d0972249-4a29-4532-9462-0ddae1c3384d" />
+
+8.	Use mirroring  option
+ 
+![Uploading image.png…]()
+
+9.	After finishing the sketch give finish sketch
+10.	View and save. Rotate the model to an isometric view and save the file
+11.	Drawing of the diagram in manual
 
 
 
